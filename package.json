@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-circuit-breaker-kit",
+  "version": "1.0.0",
+  "description": "Zero-Dep Circuit Breaker & Full-Jitter Retry Utility",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-circuit-breaker-kit": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-circuit-breaker-kit"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
